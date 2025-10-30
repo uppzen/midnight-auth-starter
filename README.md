@@ -1,5 +1,15 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Midnight Auth Example
+
+This example demonstrates how to integrate [@uppzen/midnight-auth](https://www.npmjs.com/package/@uppzen/midnight-auth) with Next.js App Router.
+
+### Key Files
+
+- `app/providers.tsx` - Client component wrapper for MidnightAuthProvider
+- `app/layout.tsx` - Root layout using the Providers wrapper
+- `app/page.tsx` - Example page with Midnight Connect button
+
 ## Getting Started
 
 First, run the development server:
